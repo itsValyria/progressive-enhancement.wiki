@@ -1,4 +1,3 @@
-# ✨ Ratings
 Ik ben begonnen bij de ratings, een leuke uitgaging. Het is mij uiteindelijk niet gelukt om de SVG sterren te gebruiken, dus ik heb daar een ```&#9733;``` voor gebruikt. Dit component is er een waar je iets een waardering kan geven, de core functionaliteit is om een input met fedback te genereren die je weer ergens voor kan gebruiken.
 
 ### Schets
