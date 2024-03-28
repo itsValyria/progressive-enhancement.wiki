@@ -1,6 +1,7 @@
 De switch, ook wel een schuifje om iets in of uit te schakelen! Denk bijvoorbeeld aan je instellingen app. De core functionaliteit is dus echt om iets aan/uit te doen.
 
 ### Schets
+![image](https://github.com/itsValyria/progressive-enhancement/assets/76444716/aa57f2e9-a8f6-4ba9-8c06-2982522a07c5)
 
 ### Eerste laag
 De switch bestaat uit een div, met hierin een input checkbox en een label, en nog wat divjes voor het bolletje dat verschuift en de achtergrond. Eigenlijk best simpel! 
