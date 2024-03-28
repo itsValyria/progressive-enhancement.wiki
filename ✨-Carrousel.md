@@ -1,6 +1,7 @@
 De carrousel! Yes! Dit gebruik je om meerdere informatie te displayen, maar op een manier die niet gelijk de website ontiegelijk lang maakt. De core functionality is dus eigenlijk om informatie te displayen, maar dit alles op 1 plek. De user kan zelf kiezen wanneer hij verder of terug wil.
 
 ### Schets
+![image](https://github.com/itsValyria/progressive-enhancement/assets/76444716/5d6b6176-5105-4ca5-881f-e938227a235c)
 
 ### Eerste laag
 Ik heb hier twee buttons, deze werken alleen met JavaScript en worden daarom ook alleen weergeven wanneer JavaSript het doet. Daar onder vind je een list, met de list items. Vrij simpel.
