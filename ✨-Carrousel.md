@@ -83,3 +83,6 @@ Hier worden de buttons pas ingeladen wanneer de DOMcontent geladen is, dus als J
 ```
 
 ### Testing
+Ik heb naast chrome (pc) getest op mijn telefoon (safari) en op firefox (pc). In alle browsers werkte het goed, als in de buttons deden het.
+
+Enkel op mijn telefoon was de snap afstand te groot, dat komt omdat deze in pixels gaat. Dit kan ik oplossen door het om te zetten naar em, of media queries te schrijven/de javascript aan te passen.
