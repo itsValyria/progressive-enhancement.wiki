@@ -1,7 +1,7 @@
 Ik ben begonnen bij de ratings, een leuke uitgaging. Het is mij uiteindelijk niet gelukt om de SVG sterren te gebruiken, dus ik heb daar een ```&#9733;``` voor gebruikt. Dit component is er een waar je iets een waardering kan geven, de core functionaliteit is om een input met fedback te genereren die je weer ergens voor kan gebruiken.
 
 ### Schets
-
+![image](https://github.com/itsValyria/progressive-enhancement/assets/76444716/2f760ab2-ad90-4d34-bcba-743456d05ff5)
 
 ### Eerste laag
 De HTML bestaat uit een form met daarin een fieldset, legend en een div. In deze div zitten alle labels en inputs. Deze inputs zijn uiteindelijk de sterren. 
