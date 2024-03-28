@@ -58,3 +58,4 @@ De CSS, is heel simpel. De sterren zet ik naast elkaar met flexbox, ook zorg ik 
 ```
 
 ### Testing
+Ik heb naast chrome (pc) getest op mijn telefoon (safari) en op firefox (pc). In alle browsers werkte het goed!
