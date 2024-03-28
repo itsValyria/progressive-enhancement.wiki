@@ -74,3 +74,4 @@ Hier word de checkbox zo gestyled dat het een slider wordt. De slide gebeurd doo
 ```
 
 ### Testing
+Ik heb naast chrome (pc) getest op mijn telefoon (safari) en op firefox (pc). In alle browsers werkte het goed!
