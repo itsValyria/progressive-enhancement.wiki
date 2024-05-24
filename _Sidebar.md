@@ -6,5 +6,5 @@
 > [✨ Carrousel](https://github.com/itsValyria/progressive-enhancement/wiki/%E2%9C%A8-Carrousel)
 
 ### 📦 Sprint 11
-> [✨ Form Validation](https://github.com/itsValyria/progressive-enhancement/wiki/%E2%9C%A8-Form-Validation) <br>
+> [✨ Pagination](https://github.com/itsValyria/progressive-enhancement/wiki/%E2%9C%A8-Pagination) <br>
 > [✨ Like Interaction](https://github.com/itsValyria/progressive-enhancement/wiki/%E2%9C%A8-Like-Interaction)
