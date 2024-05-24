@@ -3,6 +3,8 @@
 ### Wat heb ik gemaakt
 Ik heb een pagination functie gemaakt voor de overzicht pagina in mijn leertaak. Deze zorgt ervoor dat er maar maximaal 6 initiatieven worden weergeven.
 
+<img width="1698" alt="image" src="https://github.com/itsValyria/progressive-enhancement/assets/76444716/e8e07371-0948-4c7d-9439-e56cb951277b">
+
 ### Eerste laag: HTML & Server-side
 
 Voor de eerste laag heb ik gebruik gemaakt van HTML en server-side JavaScript. Dit zorgt ervoor dat zonder CSS en client-side JavaScript de functie alsnog werkt. Dit heb ik getest. Het ziet er alleen heel lelijk uit ;)
